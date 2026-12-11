@@ -1,0 +1,2351 @@
+{
+ "corpus": {
+  "papers": 150,
+  "sentences": 21556,
+  "words": 502198,
+  "all_papers": 235,
+  "all_words": 761459
+ },
+ "sent_len": {
+  "mean": 23.3,
+  "median": 22.0,
+  "p10": 12,
+  "p25": 16,
+  "p75": 29,
+  "p90": 36,
+  "p95": 41,
+  "share_le15": 0.222,
+  "share_16_25": 0.431,
+  "share_26_35": 0.237,
+  "share_gt35": 0.11,
+  "share_gt45": 0.03
+ },
+ "para": {
+  "sent_mean": 7.5,
+  "sent_median": 6,
+  "words_mean": 207,
+  "words_median": 169
+ },
+ "passive_share": 0.483,
+ "we_share": 0.101,
+ "commas_per_sent": 1.14,
+ "punct_per_1000w": {
+  "(": 15.58,
+  ";": 1.54,
+  ":": 1.3,
+  "–": 0.99,
+  "—": 0.03,
+  "“": 0.27,
+  "\"": 0.02,
+  "?": 0.01
+ },
+ "modal": {
+  "can": 6.61,
+  "will": 0.51,
+  "could": 0.5,
+  "should": 0.49,
+  "may": 0.44,
+  "would": 0.21,
+  "must": 0.19,
+  "might": 0.04,
+  "shall": 0.01,
+  "lensshould": 0.0
+ },
+ "preferred": {
+  "VERB": [
+   "use",
+   "show",
+   "demonstrate",
+   "design",
+   "achieve",
+   "fabricate",
+   "increase",
+   "control",
+   "propose",
+   "apply",
+   "provide",
+   "obtain",
+   "realize",
+   "require",
+   "generate",
+   "make",
+   "calculate",
+   "compare",
+   "include",
+   "enable",
+   "enhance",
+   "exhibit",
+   "induce",
+   "produce",
+   "change",
+   "measure",
+   "consider",
+   "result",
+   "reduce",
+   "develop",
+   "form",
+   "compose",
+   "depend",
+   "allow",
+   "observe",
+   "integrate",
+   "introduce",
+   "report",
+   "consist",
+   "exploit",
+   "investigate",
+   "describe",
+   "give",
+   "improve",
+   "find",
+   "cause",
+   "lead",
+   "discuss",
+   "limit",
+   "follow",
+   "present",
+   "determine",
+   "vary",
+   "utilize",
+   "optimize",
+   "occur",
+   "study",
+   "perform",
+   "see",
+   "support",
+   "indicate",
+   "overcome",
+   "operate",
+   "decrease",
+   "define",
+   "combine",
+   "exist",
+   "represent",
+   "conduct",
+   "become",
+   "confirm",
+   "create",
+   "cover",
+   "adjust",
+   "affect",
+   "analyze",
+   "know",
+   "call",
+   "suggest",
+   "manipulate",
+   "transfer",
+   "work",
+   "prepare",
+   "prove",
+   "place",
+   "need",
+   "remove",
+   "implement",
+   "arrange",
+   "set",
+   "expect",
+   "relate",
+   "add",
+   "note",
+   "employ",
+   "remain",
+   "fix",
+   "correspond",
+   "match",
+   "verify",
+   "take",
+   "reach",
+   "convert",
+   "engineer",
+   "contain",
+   "appear",
+   "involve",
+   "solve",
+   "capture",
+   "characterize",
+   "minimize",
+   "maintain",
+   "embed",
+   "construct",
+   "extend",
+   "understand",
+   "satisfy",
+   "simulate",
+   "review",
+   "select",
+   "explain",
+   "yield",
+   "examine",
+   "evaluate",
+   "drive",
+   "predict",
+   "expand",
+   "suppress",
+   "offer",
+   "replace",
+   "choose",
+   "express",
+   "emerge",
+   "adopt",
+   "build",
+   "extract",
+   "contribute",
+   "detect",
+   "connect",
+   "possess",
+   "mean",
+   "imply",
+   "explore",
+   "facilitate",
+   "locate",
+   "prevent",
+   "suffer",
+   "derive",
+   "reveal",
+   "rely"
+  ],
+  "ADJ": [
+   "high",
+   "large",
+   "different",
+   "low",
+   "various",
+   "single",
+   "conventional",
+   "effective",
+   "small",
+   "complex",
+   "multiple",
+   "practical",
+   "experimental",
+   "efficient",
+   "previous",
+   "new",
+   "similar",
+   "physical",
+   "simple",
+   "possible",
+   "additional",
+   "numerical",
+   "wide",
+   "recent",
+   "broad",
+   "specific",
+   "important",
+   "significant",
+   "arbitrary",
+   "direct",
+   "general",
+   "great",
+   "perfect",
+   "entire",
+   "sensitive",
+   "distinct",
+   "theoretical",
+   "current",
+   "certain",
+   "difficult",
+   "limited",
+   "appropriate",
+   "good",
+   "fundamental",
+   "main",
+   "unique",
+   "promising",
+   "particular",
+   "novel",
+   "potential",
+   "further",
+   "narrow",
+   "complete",
+   "suitable",
+   "typical",
+   "overall",
+   "original",
+   "interesting",
+   "useful",
+   "critical",
+   "robust",
+   "comparable",
+   "fast",
+   "optimal",
+   "ideal",
+   "future",
+   "major",
+   "complicated",
+   "available",
+   "advanced",
+   "easy",
+   "essential",
+   "consistent",
+   "simultaneous",
+   "key",
+   "diverse",
+   "precise",
+   "rapid",
+   "equal",
+   "versatile",
+   "negligible",
+   "clear",
+   "necessary",
+   "extraordinary",
+   "capable",
+   "orthogonal",
+   "well",
+   "nanoscale",
+   "excited",
+   "objective"
+  ],
+  "ADV": [
+   "also",
+   "however",
+   "therefore",
+   "then",
+   "respectively",
+   "recently",
+   "here",
+   "thus",
+   "furthermore",
+   "experimentally",
+   "highly",
+   "moreover",
+   "directly",
+   "finally",
+   "easily",
+   "still",
+   "significantly",
+   "simultaneously",
+   "generally",
+   "strongly",
+   "extremely",
+   "actively",
+   "widely",
+   "consequently",
+   "numerically",
+   "relatively",
+   "fully",
+   "thereby",
+   "especially",
+   "hence",
+   "instead",
+   "selectively",
+   "previously",
+   "rather",
+   "additionally",
+   "mainly",
+   "clearly",
+   "almost",
+   "theoretically",
+   "continuously",
+   "completely",
+   "approximately",
+   "effectively",
+   "usually",
+   "often",
+   "successfully",
+   "gradually",
+   "sufficiently",
+   "similarly",
+   "typically",
+   "particularly",
+   "efficiently",
+   "perfectly",
+   "closely",
+   "yet",
+   "rapidly",
+   "subsequently",
+   "slightly",
+   "simply",
+   "regardless",
+   "greatly",
+   "meanwhile",
+   "specifically",
+   "arbitrarily",
+   "next",
+   "precisely",
+   "independently",
+   "nevertheless",
+   "carefully",
+   "commonly",
+   "extensively",
+   "accordingly",
+   "mostly",
+   "already"
+  ],
+  "NOUN": [
+   "structure",
+   "material",
+   "method",
+   "device",
+   "system",
+   "design",
+   "process",
+   "property",
+   "application",
+   "efficiency",
+   "result",
+   "fabrication",
+   "time",
+   "effect",
+   "range",
+   "response",
+   "condition",
+   "size",
+   "direction",
+   "study",
+   "parameter",
+   "simulation",
+   "area",
+   "change",
+   "order",
+   "component",
+   "type",
+   "model",
+   "performance",
+   "region",
+   "approach",
+   "addition",
+   "example",
+   "scale",
+   "solution",
+   "value",
+   "difference",
+   "research",
+   "sample",
+   "ratio",
+   "shape",
+   "number",
+   "factor",
+   "information",
+   "technique",
+   "step",
+   "interaction",
+   "section",
+   "function",
+   "case",
+   "distribution",
+   "measurement",
+   "characteristic",
+   "target",
+   "enhancement",
+   "control",
+   "work",
+   "term",
+   "regime",
+   "development",
+   "mechanism",
+   "limitation",
+   "feature",
+   "cost",
+   "use",
+   "contrast",
+   "problem",
+   "phenomenon",
+   "technology",
+   "increase",
+   "platform",
+   "advantage",
+   "part",
+   "concept",
+   "analysis",
+   "level",
+   "rate",
+   "degree",
+   "position",
+   "optimization",
+   "potential",
+   "way",
+   "generation",
+   "form",
+   "functionality",
+   "experiment",
+   "principle",
+   "limit",
+   "operation",
+   "ability",
+   "calculation",
+   "capability",
+   "quality",
+   "dimension",
+   "error",
+   "theory",
+   "behavior",
+   "challenge",
+   "production",
+   "amount",
+   "aspect",
+   "detection",
+   "combination",
+   "configuration",
+   "sensitivity"
+  ]
+ },
+ "preferred_rate": {
+  "VERB": {
+   "use": 73.92,
+   "show": 24.17,
+   "demonstrate": 17.26,
+   "design": 14.46,
+   "achieve": 14.14,
+   "fabricate": 12.27,
+   "increase": 11.91,
+   "control": 10.41,
+   "propose": 10.0,
+   "apply": 9.88,
+   "provide": 9.32,
+   "obtain": 8.9,
+   "realize": 8.8,
+   "require": 8.54,
+   "generate": 8.02,
+   "make": 7.96,
+   "calculate": 7.93,
+   "compare": 7.87,
+   "include": 7.47,
+   "enable": 7.21,
+   "enhance": 7.17,
+   "exhibit": 6.87,
+   "induce": 6.71,
+   "produce": 6.59,
+   "change": 6.57,
+   "measure": 6.49,
+   "consider": 6.41,
+   "result": 6.25,
+   "reduce": 5.93,
+   "develop": 5.89,
+   "form": 5.89,
+   "compose": 5.83,
+   "depend": 5.73,
+   "allow": 5.6,
+   "observe": 5.36,
+   "integrate": 5.26,
+   "introduce": 5.24,
+   "report": 5.22,
+   "consist": 5.12,
+   "exploit": 4.96,
+   "investigate": 4.94,
+   "describe": 4.74,
+   "give": 4.52,
+   "improve": 4.46,
+   "find": 4.4,
+   "cause": 4.3,
+   "lead": 4.24,
+   "discuss": 4.2,
+   "limit": 4.06,
+   "follow": 4.06,
+   "present": 4.06,
+   "determine": 3.96,
+   "vary": 3.92,
+   "utilize": 3.92,
+   "optimize": 3.9,
+   "occur": 3.82,
+   "study": 3.78,
+   "perform": 3.78,
+   "see": 3.76,
+   "support": 3.7,
+   "indicate": 3.66,
+   "overcome": 3.6,
+   "operate": 3.6,
+   "decrease": 3.56,
+   "define": 3.5,
+   "combine": 3.41,
+   "exist": 3.37,
+   "represent": 3.31,
+   "conduct": 3.27,
+   "become": 3.25,
+   "confirm": 3.23,
+   "create": 3.11,
+   "cover": 3.11,
+   "adjust": 3.09,
+   "affect": 2.91,
+   "analyze": 2.87,
+   "know": 2.81,
+   "call": 2.67,
+   "suggest": 2.67,
+   "manipulate": 2.63,
+   "transfer": 2.61,
+   "work": 2.59,
+   "prepare": 2.59,
+   "prove": 2.57,
+   "place": 2.57,
+   "need": 2.57,
+   "remove": 2.57,
+   "implement": 2.45,
+   "arrange": 2.41,
+   "set": 2.37,
+   "expect": 2.35,
+   "relate": 2.29,
+   "add": 2.29,
+   "note": 2.27,
+   "employ": 2.27,
+   "remain": 2.25,
+   "fix": 2.23,
+   "correspond": 2.21,
+   "match": 2.19,
+   "verify": 2.19,
+   "take": 2.15,
+   "reach": 2.11,
+   "convert": 2.09,
+   "engineer": 1.99,
+   "contain": 1.91,
+   "appear": 1.91,
+   "involve": 1.89,
+   "solve": 1.89,
+   "capture": 1.85,
+   "characterize": 1.85,
+   "minimize": 1.83,
+   "maintain": 1.81,
+   "embed": 1.79,
+   "construct": 1.75,
+   "extend": 1.73,
+   "understand": 1.67,
+   "satisfy": 1.67,
+   "simulate": 1.67,
+   "review": 1.65,
+   "select": 1.63,
+   "explain": 1.61,
+   "yield": 1.59,
+   "examine": 1.53,
+   "evaluate": 1.53,
+   "drive": 1.53,
+   "predict": 1.47,
+   "expand": 1.47,
+   "suppress": 1.43,
+   "offer": 1.41,
+   "replace": 1.41,
+   "choose": 1.41,
+   "express": 1.39,
+   "emerge": 1.39,
+   "adopt": 1.37,
+   "build": 1.35,
+   "extract": 1.35,
+   "contribute": 1.29,
+   "detect": 1.29,
+   "connect": 1.29,
+   "possess": 1.29,
+   "mean": 1.27,
+   "imply": 1.27,
+   "explore": 1.27,
+   "facilitate": 1.27,
+   "locate": 1.25,
+   "prevent": 1.23,
+   "suffer": 1.23,
+   "derive": 1.17,
+   "reveal": 1.15,
+   "rely": 1.15
+  },
+  "ADJ": {
+   "high": 39.88,
+   "large": 16.39,
+   "different": 16.35,
+   "low": 16.11,
+   "various": 10.93,
+   "single": 10.37,
+   "conventional": 10.0,
+   "effective": 7.19,
+   "small": 7.07,
+   "complex": 5.0,
+   "multiple": 4.9,
+   "practical": 4.22,
+   "experimental": 4.08,
+   "efficient": 3.84,
+   "previous": 3.66,
+   "new": 3.62,
+   "similar": 3.5,
+   "physical": 3.5,
+   "simple": 3.37,
+   "possible": 3.33,
+   "additional": 3.29,
+   "numerical": 3.25,
+   "wide": 3.25,
+   "recent": 2.81,
+   "broad": 2.75,
+   "specific": 2.65,
+   "important": 2.47,
+   "significant": 2.45,
+   "arbitrary": 2.43,
+   "direct": 2.41,
+   "general": 2.35,
+   "great": 2.33,
+   "perfect": 2.21,
+   "entire": 2.21,
+   "sensitive": 2.17,
+   "distinct": 2.15,
+   "theoretical": 2.13,
+   "current": 2.05,
+   "certain": 1.85,
+   "difficult": 1.81,
+   "limited": 1.81,
+   "appropriate": 1.81,
+   "good": 1.81,
+   "fundamental": 1.79,
+   "main": 1.75,
+   "unique": 1.75,
+   "promising": 1.69,
+   "particular": 1.57,
+   "novel": 1.57,
+   "potential": 1.57,
+   "further": 1.51,
+   "narrow": 1.49,
+   "complete": 1.45,
+   "suitable": 1.43,
+   "typical": 1.39,
+   "overall": 1.35,
+   "original": 1.33,
+   "interesting": 1.27,
+   "useful": 1.27,
+   "critical": 1.27,
+   "robust": 1.25,
+   "comparable": 1.23,
+   "fast": 1.23,
+   "optimal": 1.23,
+   "ideal": 1.19,
+   "future": 1.17,
+   "major": 1.14,
+   "complicated": 1.14,
+   "available": 1.12,
+   "advanced": 1.1,
+   "easy": 1.08,
+   "essential": 1.08,
+   "consistent": 1.08,
+   "simultaneous": 1.06,
+   "key": 1.04,
+   "diverse": 1.02,
+   "precise": 1.02,
+   "rapid": 1.02,
+   "equal": 1.0,
+   "versatile": 1.0,
+   "negligible": 1.0,
+   "clear": 1.0,
+   "necessary": 0.96,
+   "extraordinary": 0.94,
+   "capable": 0.94,
+   "orthogonal": 0.94,
+   "well": 0.94,
+   "nanoscale": 0.94,
+   "excited": 0.92,
+   "objective": 0.92
+  },
+  "ADV": {
+   "also": 20.67,
+   "however": 14.38,
+   "therefore": 11.81,
+   "then": 8.68,
+   "respectively": 6.79,
+   "recently": 5.28,
+   "here": 5.04,
+   "thus": 5.04,
+   "furthermore": 4.8,
+   "experimentally": 4.52,
+   "highly": 4.18,
+   "moreover": 3.33,
+   "directly": 3.11,
+   "finally": 2.53,
+   "easily": 2.49,
+   "still": 2.43,
+   "significantly": 2.41,
+   "simultaneously": 2.27,
+   "generally": 2.25,
+   "strongly": 2.07,
+   "extremely": 2.07,
+   "actively": 2.05,
+   "widely": 2.03,
+   "consequently": 1.95,
+   "numerically": 1.87,
+   "relatively": 1.79,
+   "fully": 1.77,
+   "thereby": 1.77,
+   "especially": 1.75,
+   "hence": 1.63,
+   "instead": 1.59,
+   "selectively": 1.59,
+   "previously": 1.53,
+   "rather": 1.53,
+   "additionally": 1.49,
+   "mainly": 1.47,
+   "clearly": 1.43,
+   "almost": 1.41,
+   "theoretically": 1.37,
+   "continuously": 1.31,
+   "completely": 1.29,
+   "approximately": 1.27,
+   "effectively": 1.23,
+   "usually": 1.17,
+   "often": 1.14,
+   "successfully": 1.1,
+   "gradually": 1.1,
+   "sufficiently": 1.1,
+   "similarly": 1.02,
+   "typically": 1.0,
+   "particularly": 0.98,
+   "efficiently": 0.96,
+   "perfectly": 0.94,
+   "closely": 0.92,
+   "yet": 0.9,
+   "rapidly": 0.9,
+   "subsequently": 0.9,
+   "slightly": 0.88,
+   "simply": 0.88,
+   "regardless": 0.88,
+   "greatly": 0.86,
+   "meanwhile": 0.84,
+   "specifically": 0.84,
+   "arbitrarily": 0.78,
+   "next": 0.72,
+   "precisely": 0.7,
+   "independently": 0.7,
+   "nevertheless": 0.68,
+   "carefully": 0.66,
+   "commonly": 0.66,
+   "extensively": 0.64,
+   "accordingly": 0.6,
+   "mostly": 0.58,
+   "already": 0.58
+  },
+  "NOUN": {
+   "structure": 34.63,
+   "material": 25.11,
+   "method": 24.09,
+   "device": 19.16,
+   "system": 18.26,
+   "design": 17.66,
+   "process": 17.56,
+   "property": 16.87,
+   "application": 16.37,
+   "efficiency": 15.71,
+   "result": 12.6,
+   "fabrication": 11.61,
+   "time": 11.47,
+   "effect": 11.21,
+   "range": 10.99,
+   "response": 10.73,
+   "condition": 10.69,
+   "size": 10.14,
+   "direction": 9.66,
+   "study": 9.32,
+   "parameter": 9.16,
+   "simulation": 8.66,
+   "area": 8.28,
+   "change": 8.04,
+   "order": 7.83,
+   "component": 7.71,
+   "type": 7.31,
+   "model": 7.07,
+   "performance": 6.91,
+   "region": 6.65,
+   "approach": 6.63,
+   "addition": 6.53,
+   "example": 6.53,
+   "scale": 6.45,
+   "solution": 6.11,
+   "value": 6.03,
+   "difference": 5.91,
+   "research": 5.87,
+   "sample": 5.85,
+   "ratio": 5.85,
+   "shape": 5.75,
+   "number": 5.75,
+   "factor": 5.68,
+   "information": 5.66,
+   "technique": 5.52,
+   "step": 5.5,
+   "interaction": 5.46,
+   "section": 5.42,
+   "function": 5.4,
+   "case": 5.4,
+   "distribution": 5.32,
+   "measurement": 5.3,
+   "characteristic": 5.16,
+   "target": 5.02,
+   "enhancement": 4.9,
+   "control": 4.68,
+   "work": 4.66,
+   "term": 4.64,
+   "regime": 4.58,
+   "development": 4.5,
+   "mechanism": 4.32,
+   "limitation": 4.26,
+   "feature": 4.26,
+   "cost": 4.18,
+   "use": 4.06,
+   "contrast": 4.0,
+   "problem": 3.84,
+   "phenomenon": 3.84,
+   "technology": 3.82,
+   "increase": 3.82,
+   "platform": 3.78,
+   "advantage": 3.72,
+   "part": 3.64,
+   "concept": 3.62,
+   "analysis": 3.48,
+   "level": 3.46,
+   "rate": 3.42,
+   "degree": 3.23,
+   "position": 3.19,
+   "optimization": 3.17,
+   "potential": 3.11,
+   "way": 3.01,
+   "generation": 2.99,
+   "form": 2.95,
+   "functionality": 2.85,
+   "experiment": 2.77,
+   "principle": 2.67,
+   "limit": 2.59,
+   "operation": 2.57,
+   "ability": 2.45,
+   "calculation": 2.41,
+   "capability": 2.35,
+   "quality": 2.35,
+   "dimension": 2.23,
+   "error": 2.19,
+   "theory": 2.17,
+   "behavior": 2.15,
+   "challenge": 2.09,
+   "production": 1.91,
+   "amount": 1.87,
+   "aspect": 1.85,
+   "detection": 1.83,
+   "combination": 1.83,
+   "configuration": 1.83,
+   "sensitivity": 1.83
+  }
+ },
+ "transitions": {
+  "can be": {
+   "per10k": 37.91,
+   "initial": 0,
+   "papers": 147
+  },
+  "also": {
+   "per10k": 20.67,
+   "initial": 86,
+   "papers": 137
+  },
+  "such as": {
+   "per10k": 17.94,
+   "initial": 0,
+   "papers": 137
+  },
+  "however": {
+   "per10k": 14.38,
+   "initial": 614,
+   "papers": 143
+  },
+  "due to": {
+   "per10k": 11.83,
+   "initial": 68,
+   "papers": 123
+  },
+  "therefore": {
+   "per10k": 11.81,
+   "initial": 442,
+   "papers": 128
+  },
+  "various": {
+   "per10k": 10.93,
+   "initial": 48,
+   "papers": 115
+  },
+  "then": {
+   "per10k": 8.68,
+   "initial": 159,
+   "papers": 119
+  },
+  "first": {
+   "per10k": 8.38,
+   "initial": 115,
+   "papers": 117
+  },
+  "based on": {
+   "per10k": 7.89,
+   "initial": 42,
+   "papers": 114
+  },
+  "which is": {
+   "per10k": 7.47,
+   "initial": 0,
+   "papers": 113
+  },
+  "it is": {
+   "per10k": 6.91,
+   "initial": 92,
+   "papers": 117
+  },
+  "respectively": {
+   "per10k": 6.79,
+   "initial": 0,
+   "papers": 108
+  },
+  "in addition": {
+   "per10k": 6.15,
+   "initial": 296,
+   "papers": 94
+  },
+  "by using": {
+   "per10k": 5.62,
+   "initial": 20,
+   "papers": 93
+  },
+  "recently": {
+   "per10k": 5.28,
+   "initial": 143,
+   "papers": 89
+  },
+  "thus": {
+   "per10k": 5.06,
+   "initial": 127,
+   "papers": 84
+  },
+  "here": {
+   "per10k": 5.04,
+   "initial": 204,
+   "papers": 105
+  },
+  "furthermore": {
+   "per10k": 4.8,
+   "initial": 240,
+   "papers": 93
+  },
+  "compared to": {
+   "per10k": 4.7,
+   "initial": 41,
+   "papers": 80
+  },
+  "as shown in": {
+   "per10k": 4.22,
+   "initial": 31,
+   "papers": 61
+  },
+  "for example": {
+   "per10k": 3.66,
+   "initial": 156,
+   "papers": 66
+  },
+  "i.e.": {
+   "per10k": 3.44,
+   "initial": 0,
+   "papers": 72
+  },
+  "moreover": {
+   "per10k": 3.33,
+   "initial": 166,
+   "papers": 70
+  },
+  "second": {
+   "per10k": 3.31,
+   "initial": 25,
+   "papers": 78
+  },
+  "because of": {
+   "per10k": 3.21,
+   "initial": 35,
+   "papers": 78
+  },
+  "that is": {
+   "per10k": 3.01,
+   "initial": 7,
+   "papers": 73
+  },
+  "which are": {
+   "per10k": 2.99,
+   "initial": 0,
+   "papers": 78
+  },
+  "owing to": {
+   "per10k": 2.91,
+   "initial": 24,
+   "papers": 39
+  },
+  "according to": {
+   "per10k": 2.77,
+   "initial": 32,
+   "papers": 61
+  },
+  "could be": {
+   "per10k": 2.75,
+   "initial": 0,
+   "papers": 68
+  },
+  "finally": {
+   "per10k": 2.53,
+   "initial": 108,
+   "papers": 69
+  },
+  "in contrast": {
+   "per10k": 2.47,
+   "initial": 110,
+   "papers": 72
+  },
+  "as a result": {
+   "per10k": 2.37,
+   "initial": 73,
+   "papers": 72
+  },
+  "generally": {
+   "per10k": 2.25,
+   "initial": 10,
+   "papers": 65
+  },
+  "in terms of": {
+   "per10k": 2.09,
+   "initial": 12,
+   "papers": 59
+  },
+  "on the other hand": {
+   "per10k": 2.01,
+   "initial": 92,
+   "papers": 61
+  },
+  "consequently": {
+   "per10k": 1.95,
+   "initial": 88,
+   "papers": 42
+  },
+  "next": {
+   "per10k": 1.85,
+   "initial": 34,
+   "papers": 51
+  },
+  "as well as": {
+   "per10k": 1.79,
+   "initial": 0,
+   "papers": 55
+  },
+  "e.g.": {
+   "per10k": 1.69,
+   "initial": 0,
+   "papers": 42
+  },
+  "overall": {
+   "per10k": 1.65,
+   "initial": 14,
+   "papers": 49
+  },
+  "hence": {
+   "per10k": 1.63,
+   "initial": 39,
+   "papers": 46
+  },
+  "not only": {
+   "per10k": 1.59,
+   "initial": 4,
+   "papers": 54
+  },
+  "with respect to": {
+   "per10k": 1.55,
+   "initial": 2,
+   "papers": 46
+  },
+  "in this study": {
+   "per10k": 1.53,
+   "initial": 42,
+   "papers": 43
+  },
+  "additionally": {
+   "per10k": 1.51,
+   "initial": 61,
+   "papers": 35
+  },
+  "in this work": {
+   "per10k": 1.47,
+   "initial": 44,
+   "papers": 34
+  },
+  "for instance": {
+   "per10k": 1.43,
+   "initial": 61,
+   "papers": 39
+  },
+  "note that": {
+   "per10k": 1.43,
+   "initial": 51,
+   "papers": 34
+  },
+  "in order to": {
+   "per10k": 1.37,
+   "initial": 28,
+   "papers": 44
+  },
+  "compared with": {
+   "per10k": 1.33,
+   "initial": 10,
+   "papers": 40
+  },
+  "in particular": {
+   "per10k": 1.21,
+   "initial": 51,
+   "papers": 39
+  },
+  "a variety of": {
+   "per10k": 1.15,
+   "initial": 3,
+   "papers": 42
+  },
+  "in general": {
+   "per10k": 1.12,
+   "initial": 39,
+   "papers": 38
+  },
+  "similarly": {
+   "per10k": 1.04,
+   "initial": 42,
+   "papers": 32
+  },
+  "typically": {
+   "per10k": 1.02,
+   "initial": 7,
+   "papers": 29
+  },
+  "there are": {
+   "per10k": 0.94,
+   "initial": 11,
+   "papers": 32
+  },
+  "there is": {
+   "per10k": 0.94,
+   "initial": 5,
+   "papers": 29
+  },
+  "subsequently": {
+   "per10k": 0.94,
+   "initial": 37,
+   "papers": 24
+  },
+  "in other words": {
+   "per10k": 0.88,
+   "initial": 38,
+   "papers": 27
+  },
+  "meanwhile": {
+   "per10k": 0.84,
+   "initial": 39,
+   "papers": 26
+  },
+  "specifically": {
+   "per10k": 0.84,
+   "initial": 17,
+   "papers": 31
+  },
+  "nevertheless": {
+   "per10k": 0.68,
+   "initial": 30,
+   "papers": 27
+  },
+  "so far": {
+   "per10k": 0.64,
+   "initial": 15,
+   "papers": 23
+  },
+  "in conclusion": {
+   "per10k": 0.64,
+   "initial": 27,
+   "papers": 29
+  },
+  "in this paper": {
+   "per10k": 0.62,
+   "initial": 24,
+   "papers": 24
+  },
+  "accordingly": {
+   "per10k": 0.6,
+   "initial": 22,
+   "papers": 22
+  },
+  "interestingly": {
+   "per10k": 0.58,
+   "initial": 27,
+   "papers": 20
+  },
+  "thanks to": {
+   "per10k": 0.52,
+   "initial": 10,
+   "papers": 16
+  },
+  "notably": {
+   "per10k": 0.5,
+   "initial": 21,
+   "papers": 17
+  },
+  "it should be noted": {
+   "per10k": 0.48,
+   "initial": 19,
+   "papers": 14
+  },
+  "indeed": {
+   "per10k": 0.46,
+   "initial": 12,
+   "papers": 18
+  },
+  "by utilizing": {
+   "per10k": 0.44,
+   "initial": 5,
+   "papers": 18
+  },
+  "etc": {
+   "per10k": 0.44,
+   "initial": 0,
+   "papers": 14
+  },
+  "importantly": {
+   "per10k": 0.4,
+   "initial": 11,
+   "papers": 18
+  },
+  "in summary": {
+   "per10k": 0.4,
+   "initial": 13,
+   "papers": 20
+  },
+  "as a proof of concept": {
+   "per10k": 0.4,
+   "initial": 16,
+   "papers": 14
+  },
+  "alternatively": {
+   "per10k": 0.34,
+   "initial": 8,
+   "papers": 14
+  },
+  "besides": {
+   "per10k": 0.32,
+   "initial": 15,
+   "papers": 9
+  },
+  "in comparison": {
+   "per10k": 0.32,
+   "initial": 5,
+   "papers": 14
+  },
+  "namely": {
+   "per10k": 0.3,
+   "initial": 3,
+   "papers": 11
+  },
+  "on the contrary": {
+   "per10k": 0.26,
+   "initial": 12,
+   "papers": 11
+  },
+  "at the same time": {
+   "per10k": 0.24,
+   "initial": 6,
+   "papers": 10
+  },
+  "to the best of our knowledge": {
+   "per10k": 0.24,
+   "initial": 6,
+   "papers": 10
+  },
+  "likewise": {
+   "per10k": 0.24,
+   "initial": 10,
+   "papers": 11
+  },
+  "a lot of": {
+   "per10k": 0.24,
+   "initial": 0,
+   "papers": 7
+  },
+  "in fact": {
+   "per10k": 0.22,
+   "initial": 11,
+   "papers": 9
+  },
+  "to date": {
+   "per10k": 0.22,
+   "initial": 6,
+   "papers": 10
+  },
+  "unfortunately": {
+   "per10k": 0.18,
+   "initial": 8,
+   "papers": 9
+  },
+  "in this regard": {
+   "per10k": 0.16,
+   "initial": 7,
+   "papers": 8
+  },
+  "to this end": {
+   "per10k": 0.16,
+   "initial": 7,
+   "papers": 6
+  },
+  "and so on": {
+   "per10k": 0.14,
+   "initial": 0,
+   "papers": 5
+  },
+  "on the basis of": {
+   "per10k": 0.14,
+   "initial": 3,
+   "papers": 7
+  },
+  "until now": {
+   "per10k": 0.14,
+   "initial": 5,
+   "papers": 7
+  },
+  "in this article": {
+   "per10k": 0.14,
+   "initial": 4,
+   "papers": 4
+  },
+  "it is worth noting": {
+   "per10k": 0.12,
+   "initial": 2,
+   "papers": 6
+  },
+  "a number of": {
+   "per10k": 0.1,
+   "initial": 3,
+   "papers": 5
+  },
+  "conversely": {
+   "per10k": 0.08,
+   "initial": 3,
+   "papers": 3
+  },
+  "plenty of": {
+   "per10k": 0.04,
+   "initial": 0,
+   "papers": 2
+  },
+  "fortunately": {
+   "per10k": 0.04,
+   "initial": 1,
+   "papers": 2
+  },
+  "nonetheless": {
+   "per10k": 0.04,
+   "initial": 2,
+   "papers": 2
+  },
+  "nowadays": {
+   "per10k": 0.02,
+   "initial": 1,
+   "papers": 1
+  },
+  "these days": {
+   "per10k": 0.02,
+   "initial": 0,
+   "papers": 1
+  }
+ },
+ "we_verbs": [
+  [
+   "demonstrate",
+   128
+  ],
+  [
+   "use",
+   121
+  ],
+  [
+   "propose",
+   73
+  ],
+  [
+   "introduce",
+   60
+  ],
+  [
+   "present",
+   53
+  ],
+  [
+   "discuss",
+   51
+  ],
+  [
+   "confirm",
+   43
+  ],
+  [
+   "calculate",
+   42
+  ],
+  [
+   "believe",
+   40
+  ],
+  [
+   "investigate",
+   38
+  ],
+  [
+   "review",
+   35
+  ],
+  [
+   "consider",
+   35
+  ],
+  [
+   "fabricate",
+   31
+  ],
+  [
+   "design",
+   30
+  ],
+  [
+   "develop",
+   25
+  ],
+  [
+   "perform",
+   24
+  ],
+  [
+   "expect",
+   24
+  ],
+  [
+   "analyze",
+   24
+  ],
+  [
+   "conduct",
+   23
+  ],
+  [
+   "measure",
+   23
+  ],
+  [
+   "describe",
+   22
+  ],
+  [
+   "focus",
+   22
+  ],
+  [
+   "examine",
+   21
+  ],
+  [
+   "compare",
+   21
+  ],
+  [
+   "show",
+   20
+  ],
+  [
+   "report",
+   19
+  ],
+  [
+   "conclude",
+   19
+  ],
+  [
+   "observe",
+   19
+  ],
+  [
+   "simulate",
+   19
+  ],
+  [
+   "provide",
+   17
+  ],
+  [
+   "find",
+   15
+  ],
+  [
+   "obtain",
+   15
+  ],
+  [
+   "assume",
+   14
+  ],
+  [
+   "prepare",
+   14
+  ],
+  [
+   "apply",
+   14
+  ],
+  [
+   "utilize",
+   13
+  ],
+  [
+   "summarize",
+   11
+  ],
+  [
+   "set",
+   11
+  ],
+  [
+   "employ",
+   10
+  ],
+  [
+   "verify",
+   10
+  ]
+ ],
+ "first1": [
+  [
+   "The",
+   4530,
+   21.02
+  ],
+  [
+   "In",
+   1450,
+   6.73
+  ],
+  [
+   "This",
+   906,
+   4.2
+  ],
+  [
+   "A",
+   620,
+   2.88
+  ],
+  [
+   "However",
+   614,
+   2.85
+  ],
+  [
+   "We",
+   563,
+   2.61
+  ],
+  [
+   "To",
+   540,
+   2.51
+  ],
+  [
+   "For",
+   537,
+   2.49
+  ],
+  [
+   "Therefore",
+   442,
+   2.05
+  ],
+  [
+   "As",
+   392,
+   1.82
+  ],
+  [
+   "These",
+   296,
+   1.37
+  ],
+  [
+   "It",
+   244,
+   1.13
+  ],
+  [
+   "Furthermore",
+   240,
+   1.11
+  ],
+  [
+   "By",
+   231,
+   1.07
+  ],
+  [
+   "When",
+   215,
+   1.0
+  ],
+  [
+   "Here",
+   204,
+   0.95
+  ],
+  [
+   "Although",
+   182,
+   0.84
+  ],
+  [
+   "After",
+   167,
+   0.77
+  ],
+  [
+   "Moreover",
+   166,
+   0.77
+  ],
+  [
+   "Then",
+   159,
+   0.74
+  ],
+  [
+   "Figure",
+   151,
+   0.7
+  ],
+  [
+   "Recently",
+   143,
+   0.66
+  ],
+  [
+   "An",
+   138,
+   0.64
+  ],
+  [
+   "Because",
+   132,
+   0.61
+  ],
+  [
+   "Thus",
+   127,
+   0.59
+  ],
+  [
+   "On",
+   125,
+   0.58
+  ],
+  [
+   "Since",
+   118,
+   0.55
+  ],
+  [
+   "First",
+   115,
+   0.53
+  ],
+  [
+   "Using",
+   113,
+   0.52
+  ],
+  [
+   "Finally",
+   108,
+   0.5
+  ],
+  [
+   "Such",
+   104,
+   0.48
+  ],
+  [
+   "At",
+   104,
+   0.48
+  ],
+  [
+   "One",
+   101,
+   0.47
+  ],
+  [
+   "They",
+   98,
+   0.45
+  ],
+  [
+   "If",
+   92,
+   0.43
+  ],
+  [
+   "Consequently",
+   88,
+   0.41
+  ],
+  [
+   "Also",
+   86,
+   0.4
+  ],
+  [
+   "Metasurfaces",
+   79,
+   0.37
+  ],
+  [
+   "Our",
+   78,
+   0.36
+  ],
+  [
+   "Another",
+   76,
+   0.35
+  ]
+ ],
+ "first2": [
+  [
+   "In addition",
+   296,
+   1.37
+  ],
+  [
+   "In this",
+   281,
+   1.3
+  ],
+  [
+   "In the",
+   201,
+   0.93
+  ],
+  [
+   "For example",
+   156,
+   0.72
+  ],
+  [
+   "However the",
+   149,
+   0.69
+  ],
+  [
+   "As a",
+   139,
+   0.64
+  ],
+  [
+   "Therefore the",
+   137,
+   0.64
+  ],
+  [
+   "On the",
+   117,
+   0.54
+  ],
+  [
+   "Here we",
+   113,
+   0.52
+  ],
+  [
+   "In contrast",
+   110,
+   0.51
+  ],
+  [
+   "For the",
+   100,
+   0.46
+  ],
+  [
+   "When the",
+   96,
+   0.45
+  ],
+  [
+   "It is",
+   92,
+   0.43
+  ],
+  [
+   "As the",
+   74,
+   0.34
+  ],
+  [
+   "Due to",
+   68,
+   0.32
+  ],
+  [
+   "The first",
+   67,
+   0.31
+  ],
+  [
+   "Although the",
+   62,
+   0.29
+  ],
+  [
+   "For instance",
+   61,
+   0.28
+  ],
+  [
+   "This is",
+   61,
+   0.28
+  ],
+  [
+   "Furthermore the",
+   61,
+   0.28
+  ],
+  [
+   "Since the",
+   60,
+   0.28
+  ],
+  [
+   "After the",
+   60,
+   0.28
+  ],
+  [
+   "We also",
+   58,
+   0.27
+  ],
+  [
+   "The proposed",
+   57,
+   0.26
+  ],
+  [
+   "Then the",
+   55,
+   0.26
+  ],
+  [
+   "Because the",
+   55,
+   0.26
+  ],
+  [
+   "Note that",
+   51,
+   0.24
+  ],
+  [
+   "In particular",
+   51,
+   0.24
+  ],
+  [
+   "The measured",
+   50,
+   0.23
+  ],
+  [
+   "Therefore we",
+   47,
+   0.22
+  ],
+  [
+   "If the",
+   47,
+   0.22
+  ],
+  [
+   "The optical",
+   46,
+   0.21
+  ],
+  [
+   "The phase",
+   45,
+   0.21
+  ],
+  [
+   "To overcome",
+   44,
+   0.2
+  ],
+  [
+   "At the",
+   42,
+   0.19
+  ],
+  [
+   "Thus the",
+   42,
+   0.19
+  ],
+  [
+   "Based on",
+   42,
+   0.19
+  ],
+  [
+   "This method",
+   41,
+   0.19
+  ],
+  [
+   "Compared to",
+   41,
+   0.19
+  ],
+  [
+   "Moreover the",
+   40,
+   0.19
+  ],
+  [
+   "In general",
+   39,
+   0.18
+  ],
+  [
+   "In other",
+   38,
+   0.18
+  ],
+  [
+   "In a",
+   36,
+   0.17
+  ],
+  [
+   "However in",
+   36,
+   0.17
+  ],
+  [
+   "Finally we",
+   36,
+   0.17
+  ],
+  [
+   "Because of",
+   35,
+   0.16
+  ],
+  [
+   "Consequently the",
+   34,
+   0.16
+  ],
+  [
+   "These results",
+   33,
+   0.15
+  ],
+  [
+   "According to",
+   32,
+   0.15
+  ],
+  [
+   "The refractive",
+   32,
+   0.15
+  ],
+  [
+   "Here the",
+   31,
+   0.14
+  ],
+  [
+   "The design",
+   31,
+   0.14
+  ],
+  [
+   "Finally the",
+   31,
+   0.14
+  ],
+  [
+   "As shown",
+   31,
+   0.14
+  ],
+  [
+   "It has",
+   30,
+   0.14
+  ],
+  [
+   "In order",
+   30,
+   0.14
+  ],
+  [
+   "The results",
+   29,
+   0.13
+  ],
+  [
+   "We believe",
+   29,
+   0.13
+  ],
+  [
+   "First the",
+   28,
+   0.13
+  ],
+  [
+   "However these",
+   27,
+   0.13
+  ]
+ ],
+ "ai_ban": [
+  "albeit",
+  "boast",
+  "bolster",
+  "burgeoning",
+  "commendable",
+  "crucially",
+  "cutting-edge",
+  "delve",
+  "elevate",
+  "elucidate",
+  "embark",
+  "empower",
+  "endeavor",
+  "foster",
+  "garner",
+  "groundbreaking",
+  "harness",
+  "holistic",
+  "intricate",
+  "invaluable",
+  "landscape",
+  "meticulous",
+  "meticulously",
+  "multifaceted",
+  "myriad",
+  "nuanced",
+  "paramount",
+  "pivotal",
+  "plethora",
+  "realm",
+  "seamless",
+  "seamlessly",
+  "shed",
+  "showcase",
+  "streamline",
+  "superb",
+  "synergy",
+  "tackle",
+  "tapestry",
+  "testament",
+  "transformative",
+  "underscore",
+  "unlock",
+  "unveil",
+  "vital"
+ ],
+ "ai_rare": [
+  "address",
+  "comprehensive",
+  "emphasize",
+  "highlight",
+  "hinder",
+  "huge",
+  "importantly",
+  "innovative",
+  "interplay",
+  "leverage",
+  "notably",
+  "noteworthy",
+  "outstanding",
+  "pave",
+  "remarkably",
+  "state-of-the-art",
+  "superior",
+  "tremendous",
+  "underpin"
+ ],
+ "ai_rate": {
+  "delve": 0.0,
+  "crucial": 71.7,
+  "pivotal": 4.0,
+  "intricate": 13.9,
+  "leverage": 23.9,
+  "underscore": 0.0,
+  "showcase": 10.0,
+  "landscape": 10.0,
+  "realm": 10.0,
+  "tapestry": 0.0,
+  "comprehensive": 33.9,
+  "robust": 125.4,
+  "seamless": 6.0,
+  "seamlessly": 2.0,
+  "harness": 6.0,
+  "foster": 8.0,
+  "paramount": 4.0,
+  "meticulous": 0.0,
+  "meticulously": 0.0,
+  "groundbreaking": 2.0,
+  "cutting-edge": 0.0,
+  "novel": 169.3,
+  "notably": 49.8,
+  "holistic": 0.0,
+  "multifaceted": 0.0,
+  "nuanced": 0.0,
+  "transformative": 0.0,
+  "unprecedented": 69.7,
+  "elucidate": 11.9,
+  "facilitate": 141.4,
+  "utilize": 392.3,
+  "elevate": 0.0,
+  "boast": 0.0,
+  "unveil": 6.0,
+  "unlock": 11.9,
+  "pave": 41.8,
+  "shed": 2.0,
+  "vital": 8.0,
+  "key": 149.3,
+  "essential": 107.5,
+  "significant": 244.9,
+  "significantly": 240.9,
+  "remarkable": 69.7,
+  "remarkably": 23.9,
+  "promising": 169.3,
+  "versatile": 101.6,
+  "innovative": 31.9,
+  "state-of-the-art": 0.0,
+  "garner": 10.0,
+  "burgeoning": 0.0,
+  "underpin": 19.9,
+  "bolster": 0.0,
+  "testament": 0.0,
+  "interplay": 21.9,
+  "endeavor": 4.0,
+  "embark": 0.0,
+  "commendable": 0.0,
+  "invaluable": 4.0,
+  "noteworthy": 15.9,
+  "synergy": 2.0,
+  "streamline": 0.0,
+  "empower": 10.0,
+  "enable": 734.8,
+  "ensure": 93.6,
+  "enhance": 722.8,
+  "highlight": 53.8,
+  "emphasize": 13.9,
+  "offer": 143.4,
+  "provide": 931.9,
+  "additionally": 149.3,
+  "furthermore": 479.9,
+  "moreover": 332.5,
+  "overall": 165.3,
+  "crucially": 0.0,
+  "importantly": 39.8,
+  "effectively": 123.5,
+  "efficiently": 95.6,
+  "successfully": 109.5,
+  "thereby": 177.2,
+  "whereas": 2.0,
+  "albeit": 0.0,
+  "outstanding": 17.9,
+  "excellent": 73.7,
+  "superior": 53.8,
+  "superb": 0.0,
+  "tremendous": 23.9,
+  "huge": 31.9,
+  "great": 233.0,
+  "various": 1093.2,
+  "diverse": 101.6,
+  "numerous": 91.6,
+  "plethora": 4.0,
+  "myriad": 2.0,
+  "realize": 882.1,
+  "achieve": 1415.8,
+  "demonstrate": 1726.4,
+  "exhibit": 718.8,
+  "show": 2445.3,
+  "present": 454.0,
+  "propose": 999.6,
+  "report": 555.6,
+  "obtain": 890.1,
+  "fabricate": 1228.6,
+  "confirm": 322.6,
+  "verify": 219.0,
+  "validate": 65.7,
+  "investigate": 493.8,
+  "study": 1310.2,
+  "explore": 127.4,
+  "examine": 153.3,
+  "reveal": 115.5,
+  "indicate": 366.4,
+  "suggest": 266.8,
+  "imply": 127.4,
+  "attribute": 111.5,
+  "expect": 235.0,
+  "believe": 83.6,
+  "note": 284.7,
+  "observe": 535.6,
+  "find": 440.1,
+  "conduct": 326.6,
+  "perform": 380.3,
+  "carry": 111.5,
+  "employ": 227.0,
+  "adopt": 137.4,
+  "use": 7797.7,
+  "apply": 987.7,
+  "introduce": 523.7,
+  "develop": 591.4,
+  "design": 3211.9,
+  "overcome": 360.4,
+  "address": 53.8,
+  "tackle": 2.0,
+  "solve": 191.2,
+  "suffer": 123.5,
+  "hinder": 55.8,
+  "limit": 665.1,
+  "remain": 225.0,
+  "require": 854.2,
+  "allow": 561.5
+ },
+ "extra_per_million": {
+  "whereas": 205.5,
+  "albeit": 1.9,
+  "state-of-the-art": 21.8,
+  "cutting-edge": 4.7,
+  "delve": 0.0,
+  "underscore": 0.0,
+  "pivotal": 1.9,
+  "tapestry": 0.0,
+  "realm": 5.7,
+  "landscape": 3.8,
+  "leverage": 2.8,
+  "showcase": 2.8,
+  "intricate": 6.6,
+  "seamless": 9.5,
+  "testament": 0.0,
+  "crucial": 37.9,
+  "notably": 36.0,
+  "comprehensive": 25.6,
+  "in the realm of": 1.9,
+  "plays a (?:crucial|key|pivotal|vital|important) role": 2.8,
+  "it is worth noting": 5.7,
+  "not only": 91.9,
+  "paves? the way": 15.2,
+  "sheds? light": 1.9,
+  "a wide range of": 28.4,
+  "a variety of": 58.7,
+  "in recent years": 13.3,
+  "attracted (?:much|great|considerable|significant|tremendous|increasing|a lot of) attention": 18.0
+ },
+ "targets": {
+  "sent_median_max": 20,
+  "sent_mean_max": 21,
+  "sent_p90_max": 30,
+  "sent_hard_max": 35,
+  "share_gt30_max": 0.1,
+  "colon_per_1000w_max": 0.3,
+  "semicolon_per_1000w_max": 0.3,
+  "emdash_max": 0,
+  "preferred_verb_share_min": 0.7
+ }
+}
